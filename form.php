@@ -7,7 +7,19 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
         .text-gradient-bw {
-            background: linear-gradient(180deg, #c4c4c47d 0%, #202020 100%);
+            background: linear-gradient(180deg, #ebebeb9d 0%, #202020 100%);
+            
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-fill-color: transparent;
+            
+            font-weight: 800;
+            display: inline-block;
+        }
+
+        .text-gradient-ww {
+            background: linear-gradient(180deg, #fbfafaa7 0%, #7e7e7ecf 100%);
             
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
@@ -62,26 +74,26 @@
                     <div class="card-header bg-gradient-luxury text-white">
                         <h3 class="card-title mb-0 text-gradient-bw">Form Input Data Pengguna</h3>
                     </div>
-                    <div class="card-body">
+                    <div class="card-body bg-gradient-royal">
                         <form method="POST" action="">
                             <div class="mb-3">
-                                <label for="nama" class="form-label">Nama Pengguna</label>
+                                <label for="nama" class="form-label text-gradient-ww">Nama Pengguna</label>
                                 <input type="text" class="form-control" id="nama" name="nama" placeholder="Masukkan nama pengguna" required>
                             </div>
 
 
                             <div class="mb-3">
-                                <label for="nomor" class="form-label">Nomor HP Pengguna</label>
+                                <label for="nomor" class="form-label text-gradient-ww">Nomor HP Pengguna</label>
                                 <input type="number" class="form-control" id="nomor" name="nomor" placeholder="Masukkan nomor induk pengguna" required>
                             </div>
 
                             <div class="mb-3">
-                                <label for="email" class="form-label">Email</label>
+                                <label for="email" class="form-label text-gradient-ww">Email</label>
                                 <input type="email" class="form-control" id="email" name="email" placeholder="Masukkan email lengkap" required>
                             </div>
 
                              <div class="mb-3">
-                                <label for="kota" class="form-label">Kota</label>
+                                <label for="kota" class="form-label text-gradient-ww">Kota</label>
                                 <input type="kota" class="form-control" id="kota" name="kota" placeholder="Masukkan kota asal" required>
                             </div>
 
